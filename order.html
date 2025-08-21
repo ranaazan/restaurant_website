@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online - Cafe Aroma</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+  <nav class="navbar">
+    <h1 class="logo">Cafe Aroma</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="order.html" class="active">Order</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- Order Section -->
+  <section class="order">
+    <h2>Place Your Order </h2>
+    <form id="orderForm" class="order-form">
+      <!-- Customer Info -->
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="e.g. 0300-1234567" required>
+
+      <label for="address">Delivery Address</label>
+      <textarea id="address" name="address" rows="3" placeholder="Enter delivery address" required></textarea>
+
+      <!-- Food Selection -->
+      <label for="food">Select Item</label>
+      <select id="food" name="food" required>
+        <option value="">-- Choose a dish --</option>
+        <option value="Pizza">Pizza</option>
+        <option value="Burger">Burger</option>
+        <option value="Cake">Cake</option>
+        <option value="Coffee">Coffee</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+
+      <!-- Submit -->
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+
+    <!-- Confirmation message -->
+    <p id="orderMessage" style="color:green; font-weight:bold; display:none; margin-top:15px;"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Restaurant | All Rights Reserved</p>
+  </footer>
+
+  <!-- Link to external JavaScript -->
+  <script src="order.js"></script>
+</body>
+</html>
